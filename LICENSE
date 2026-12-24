@@ -1,0 +1,54 @@
+Anime Realism — Personal Use Mod Distribution License
+Copyright (c) 2026 businessmachines02. All rights reserved.
+
+Official Releases: https://github.com/businessmachines02/anime-realism
+
+1. Grant of Limited Personal-Use License
+Subject to the restrictions below, businessmachines02 ("Author") grants you a
+revocable, non-exclusive, non-transferable, personal, non-commercial license
+solely to download unmodified official release archives of Anime Realism
+(`anime_realism-X.Y.Z.zip`) from the official release page above and install
+and run them within Gen1Recomp for your own personal gameplay.
+
+2. Restrictions (No Copying, Forks, Redistribution, or Derivative Mods)
+All rights not expressly granted in Section 1 are reserved by the Author.
+Without prior written permission from businessmachines02, you may NOT:
+
+  a. copy, extract, reuse, port, adapt, translate, or incorporate any Lua
+     source code, combat/locomotion/AI/camera algorithms, binary ROM decoders,
+     procedural generators, UI layouts, map schemas, or original assets from
+     Anime Realism into any other mod, software project, or repository;
+
+  b. publish, redistribute, mirror, rehost, or bundle Anime Realism (whether
+     unmodified or modified, in whole or in part, or inside "modpacks") on any
+     website, Git repository, Discord server, launcher, or file host;
+
+  c. create, distribute, or publish modified versions, forks, patches, or
+     derivative works based on Anime Realism; or
+
+  d. sell, rent, sublicense, monetize, or use any part of Anime Realism for
+     commercial purposes or for training machine-learning / code-generation
+     models.
+
+3. Third-Party & Game Intellectual Property Notice
+This license governs only the original code, systems, data tables, and original
+assets authored by businessmachines02. Pokémon, character and creature names,
+and all game assets extracted locally on the user's device from user-supplied
+ROMs remain the exclusive property of Nintendo, Creatures Inc., GAME FREAK inc.,
+HAL Laboratory, Inc., and Spike Chunsoft Co., Ltd. Official Anime Realism
+archives distribute zero Nintendo, Creatures, GAME FREAK, HAL Laboratory, or
+Spike Chunsoft ROM images or ROM-derived game assets.
+
+4. Termination
+Any breach of Section 2 automatically and immediately terminates your license
+to use Anime Realism without prejudice to any legal, equitable, or platform
+enforcement remedies (including DMCA / takedown notices) available to the
+Author.
+
+5. Disclaimer of Warranty & Limitation of Liability
+ANIME REALISM IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY
+KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. IN NO
+EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY,
+WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR
+IN CONNECTION WITH ANIME REALISM OR THE USE OR OTHER DEALINGS IN ANIME REALISM.
