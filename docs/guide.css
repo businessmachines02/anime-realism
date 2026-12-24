@@ -1,0 +1,105 @@
+* { box-sizing: border-box }
+:root {
+  color-scheme: dark;
+  --night: #0d1420; --plate: #141d2e; --raised: #1c2840; --line: #2b3b58;
+  --ink: #f6f3e8; --text: #ced7e6; --dim: #93a3bd;
+  --ring: #6fd8f2; --gold: #ffd15c; --ember: #ff7a4d; --leaf: #8fd672;
+}
+html { scroll-padding-top: 5rem }
+body { margin: 0; background: var(--night); color: var(--text); font: 17px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif }
+a { color: var(--ring); text-underline-offset: .2em }
+a:hover { color: var(--gold) }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; border-radius: 3px }
+strong { color: var(--ink) }
+kbd { display: inline-block; min-width: 1.75em; padding: .05em .45em; text-align: center; font: 600 .82em/1.5 ui-monospace, Menlo, Consolas, monospace; color: var(--ink); background: var(--raised); border: 1px solid var(--line); border-bottom-width: 3px; border-radius: 5px }
+.skip { position: fixed; left: 1rem; top: -5rem; z-index: 9; padding: .5rem 1rem; background: var(--gold); color: var(--night) }
+.skip:focus { top: .5rem }
+
+header { position: sticky; top: 0; z-index: 5; background: var(--plate); border-bottom: 2px solid var(--line) }
+.bar { display: flex; align-items: center; gap: .75rem; max-width: 1280px; min-height: 60px; margin: auto; padding: 0 1.5rem }
+.brand { display: flex; align-items: center; gap: .6rem; margin-right: auto; color: var(--ink); font-weight: 800; text-decoration: none; white-space: nowrap }
+.brand span { color: var(--dim); font-weight: 500 }
+.brand i { width: 22px; height: 22px; border: 3px solid var(--ring); border-radius: 50%; background: radial-gradient(circle, var(--gold) 0 28%, transparent 32%) }
+button { min-height: 38px; padding: 0 .85rem; font: inherit; font-size: .9rem; color: var(--text); background: var(--night); border: 1px solid var(--line); border-radius: 7px; cursor: pointer }
+button:hover { border-color: var(--ring) }
+#open-menu { display: none }
+
+.frame { display: grid; grid-template-columns: 210px minmax(0, 1fr) 180px; gap: 2.75rem; max-width: 1280px; margin: auto; padding: 0 1.5rem }
+#topics, .toc { position: sticky; top: 62px; align-self: start; max-height: calc(100vh - 62px); overflow-y: auto; padding: 1.75rem 0 }
+#topics h2, .toc h2 { margin: 0 0 .4rem; font-size: .74rem; letter-spacing: .08em; text-transform: uppercase; color: var(--gold) }
+#topics section + section { margin-top: 1.4rem }
+#topics ul, .toc ul { margin: 0; padding: 0; list-style: none }
+#topics a, .toc a { display: block; padding: .3rem .7rem; font-size: .92rem; line-height: 1.4; color: var(--text); text-decoration: none; border-left: 3px solid transparent }
+#topics a:hover, .toc a:hover { color: var(--ring) }
+#topics a[aria-current] { color: var(--ink); font-weight: 700; background: var(--raised); border-color: var(--ember); border-radius: 0 6px 6px 0 }
+.toc a { padding-left: 0; font-size: .84rem; color: var(--dim) }
+
+main { min-width: 0; padding: 2.25rem 0 3rem }
+h1 { margin: 0 0 1rem; font-size: clamp(2rem, 4.5vw, 3rem); line-height: 1.1; letter-spacing: -.03em; color: var(--ink); text-wrap: balance }
+.kicker { margin: 0 0 .35rem; font-size: .8rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--gold) }
+.lead { margin: 0 0 1.75rem; padding-bottom: 1.25rem; font-size: 1.15rem; line-height: 1.5; color: var(--dim); border-bottom: 1px solid var(--line) }
+.hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 380px); gap: 2.25rem; align-items: center; margin-bottom: 2.5rem }
+.hero img { display: block; width: 100%; height: auto; border: 2px solid var(--line); border-radius: 14px; box-shadow: 0 18px 50px rgb(255 122 77 / .22) }
+.hero p { font-size: 1.1rem }
+.go { display: flex; flex-wrap: wrap; gap: .75rem; margin: 1.5rem 0 0 }
+.go a { padding: .6rem 1.3rem; font-size: 1rem; font-weight: 700; text-decoration: none; color: var(--ink); border: 2px solid var(--line); border-radius: 9px }
+.go a:hover { border-color: var(--ring) }
+.go .main { color: var(--night); background: var(--gold); border-color: var(--gold) }
+.go .main:hover { background: var(--ink); border-color: var(--ink) }
+article h2 { margin: 2.6rem 0 .75rem; font-size: 1.5rem; line-height: 1.25; letter-spacing: -.015em; color: var(--ink) }
+article p, article li { max-width: 68ch }
+article li + li { margin-top: .35rem }
+figure { margin: 1.75rem 0 }
+figure img { display: block; width: 100%; max-width: 760px; height: auto; border: 2px solid var(--line); border-radius: 10px; image-rendering: pixelated }
+figcaption { margin-top: .55rem; font-size: .9rem; color: var(--dim) }
+.table { overflow-x: auto; margin: 1.25rem 0; border: 1px solid var(--line); border-radius: 10px }
+table { width: 100%; border-collapse: collapse; font-size: .95rem; line-height: 1.5 }
+th, td { padding: .65rem .9rem; text-align: left; vertical-align: top }
+th { color: var(--ink); background: var(--raised) }
+tbody tr:nth-child(even) td { background: rgb(20 29 46 / .6) }
+tr + tr td, tbody tr:first-child td { border-top: 1px solid var(--line) }
+.note { margin: 1.5rem 0; padding: .15rem 1.1rem; background: var(--plate); border-left: 4px solid var(--gold); border-radius: 0 8px 8px 0 }
+
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: .85rem; margin: 0; padding: 0; list-style: none }
+.cards li { margin: 0 !important }
+.cards a { display: block; height: 100%; padding: 1rem 1.1rem; text-decoration: none; background: var(--plate); border: 1px solid var(--line); border-top: 3px solid var(--group, var(--ring)); border-radius: 10px }
+.your-team { --group: var(--leaf) }
+.help { --group: var(--gold) }
+.cards a:hover { border-color: var(--ring); background: var(--raised) }
+.cards strong { display: block; margin-bottom: .25rem }
+.cards span { font-size: .92rem; line-height: 1.45; color: var(--dim); display: block }
+.clips { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1.25rem; padding: 0; list-style: none }
+.clips li { margin: 0 !important; font-size: .95rem }
+.clips img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; margin-bottom: .5rem; border: 2px solid var(--line); border-radius: 10px }
+.clips a:hover img { border-color: var(--gold) }
+
+.turn { display: flex; justify-content: space-between; gap: 1rem; margin-top: 3.5rem; padding-top: 1.25rem; border-top: 1px solid var(--line) }
+.turn a { font-weight: 700; text-decoration: none }
+.turn span { display: block; font-size: .8rem; font-weight: 400; color: var(--dim) }
+.next { text-align: right }
+footer { border-top: 1px solid var(--line); padding: 1.5rem; text-align: center; font-size: .86rem; color: var(--dim) }
+footer p { max-width: 75ch; margin: .4rem auto }
+footer a { margin: 0 .5rem }
+
+dialog { width: min(620px, calc(100vw - 2rem)); max-height: 76vh; margin: 9vh auto auto; padding: 1rem; color: var(--text); background: var(--plate); border: 2px solid var(--line); border-radius: 12px }
+dialog::backdrop { background: rgb(5 9 16 / .75) }
+#query { width: 100%; padding: .7rem .9rem; font: inherit; color: var(--ink); background: var(--night); border: 1px solid var(--line); border-radius: 8px }
+#results { margin: .6rem 0 0; padding: 0; list-style: none }
+#results a { display: block; padding: .6rem .7rem; text-decoration: none; border-radius: 8px }
+#results a:hover, #results a:focus { background: var(--raised) }
+#results span { display: block; font-size: .87rem; line-height: 1.45; color: var(--dim) }
+
+@media (max-width: 1080px) { .frame { grid-template-columns: 200px minmax(0, 1fr) } .toc { display: none } }
+@media (max-width: 760px) {
+  #open-menu { display: block }
+  .bar { padding: 0 1rem }
+  .brand span, #open-search kbd { display: none }
+  .frame { display: block; padding: 0 1rem }
+  #topics { display: none; position: static; max-height: none; border-bottom: 1px solid var(--line) }
+  #topics.open { display: block }
+  main { padding-top: 1.5rem }
+  .hero { grid-template-columns: 1fr; gap: 1.5rem }
+  .hero img { max-width: 420px; margin: auto; order: -1 }
+  .hero > div { order: 1 }
+  th, td { padding: .55rem .65rem }
+}
